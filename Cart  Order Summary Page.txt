@@ -1,0 +1,3 @@
+Cart Order/Summary Page:
+
+Displays selected items, quantities, subtotal, taxes, discounts/promo codes, shipping fees, and the final total with a "Proceed to Checkout" button.

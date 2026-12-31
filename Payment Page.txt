@@ -1,0 +1,1 @@
+Payment Page:Lets the user choose a payment method (Card, UPI, Net Banking, Wallet) and enter payment details. Tip: If using gateways like Razorpay, Stripe, or Cashfree, this is often a hosted checkout or secure popup rather than a custom form

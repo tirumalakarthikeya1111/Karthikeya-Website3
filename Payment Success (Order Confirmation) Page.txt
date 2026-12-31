@@ -1,0 +1,1 @@
+Payment-Success Page:Displays the order ID, transaction/reference ID, amount paid, itemized receipt, and a "Continue Shopping" or "Download Invoice" button.
